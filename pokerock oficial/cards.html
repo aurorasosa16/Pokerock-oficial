@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Carta Pokémon</title>
+
+<style>
+
+body{
+    background: #1e1e1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card{
+    width: 300px;
+    background: linear-gradient(180deg, #ffe066, #ffcc00);
+    border-radius: 20px;
+    padding: 15px;
+    border: 8px solid #f5d142;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+.topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.hp{
+    color: red;
+}
+
+.imagem{
+    margin-top: 10px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 4px solid #d4af37;
+}
+
+.imagem img{
+    width: 100%;
+    display: block;
+}
+
+.tipo{
+    text-align: center;
+    background: #ffec99;
+    padding: 5px;
+    margin-top: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.ataque{
+    margin-top: 15px;
+    background: rgba(255,255,255,0.5);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.ataque h3{
+    margin: 0;
+}
+
+.rodape{
+    margin-top: 10px;
+    font-size: 12px;
+    text-align: center;
+}
+
+</style>
+</head>
+<body>
+
+<div class="card">
+
+    <div class="topo">
+        <span>Pikachu</span>
+        <span class="hp">80 HP</span>
+    </div>
+
+    <div class="imagem">
+        <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/025.png">
+    </div>
+
+    <div class="tipo">
+        ⚡ Eléctrico
+    </div>
+
+    <div class="ataque">
+        <h3>Impactrueno</h3>
+        <p>Hace 30 puntos de daño.</p>
+    </div>
+
+    <div class="rodape">
+        Pokémon básico
+    </div>
+
+</div>
+
+</body>
+</html>
